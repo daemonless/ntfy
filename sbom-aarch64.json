@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T23:55:01Z",
+  "generated": "2026-12-19T11:25:42Z",
   "image": "ntfy",
   "tags": {
     "pkg-aarch64": {
       "app_version": "2.29.0_4",
       "arch": "aarch64",
-      "generated": "2026-12-17T23:53:14Z",
+      "generated": "2026-12-19T11:23:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -802,9 +802,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "2.29.0_3",
+      "app_version": "2.29.0_4",
       "arch": "aarch64",
-      "generated": "2026-12-17T23:53:20Z",
+      "generated": "2026-12-19T11:24:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1051,7 +1051,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1080,7 +1080,7 @@
               "APACHE20"
             ],
             "name": "go-ntfy",
-            "version": "2.29.0_3"
+            "version": "2.29.0_4"
           },
           {
             "licenses": [
@@ -1570,7 +1570,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
