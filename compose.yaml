@@ -3,7 +3,7 @@ name: ntfy
 x-daemonless:
   title: "ntfy"
   icon: ":simple-ntfy:"
-  category: "Utilities"
+  category: "Automation & Comms"
   description: "Simple HTTP-based pub-sub notification service: send notifications to your phone or desktop from any script with a PUT or POST."
   upstream_url: "https://github.com/binwiederhier/ntfy"
   web_url: "https://ntfy.sh"
